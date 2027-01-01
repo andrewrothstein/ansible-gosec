@@ -1,6 +1,6 @@
 ---
 # defaults file for ansible-gosec
-gosec_ver: 2.22.3
+gosec_ver: 2.31.0
 gosec_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -328,3 +328,263 @@ gosec_checksums:
     windows_amd64: sha256:723f84c0c3d51185e58a877ee7bfed890afa676d125ae95fbc51d52372beb2ed
     # https://github.com/securego/gosec/releases/download/v2.22.3/gosec_2.22.3_windows_arm64.tar.gz
     windows_arm64: sha256:18d4cb836b3feedd206b83a1d7ef8fe19f9bec28e5195166acfc30f16838c913
+  '2.22.4':
+    # https://github.com/securego/gosec/releases/download/v2.22.4/gosec_2.22.4_darwin_amd64.tar.gz
+    darwin_amd64: sha256:6b30adeb3829b8481c8e9c4a9f027f0a96dcc943aef56fc24cdf26ff54c802d9
+    # https://github.com/securego/gosec/releases/download/v2.22.4/gosec_2.22.4_darwin_arm64.tar.gz
+    darwin_arm64: sha256:a9cfa87c68467e53cc8b6380a3ed4ee69a6d5593c88e7308ee0992ae19cd6012
+    # https://github.com/securego/gosec/releases/download/v2.22.4/gosec_2.22.4_linux_amd64.tar.gz
+    linux_amd64: sha256:2a7f67f720c20cb6922857fb474c095872ce4ec0364d1783347800bf0d5f22bf
+    # https://github.com/securego/gosec/releases/download/v2.22.4/gosec_2.22.4_linux_arm64.tar.gz
+    linux_arm64: sha256:6a2c5d993cc0f5d8d43a9af04addd47d8f1b2107fc156c4e7bc743292d2c94bf
+    # https://github.com/securego/gosec/releases/download/v2.22.4/gosec_2.22.4_windows_amd64.tar.gz
+    windows_amd64: sha256:9c2e72235f2bc94291ea6d3781c81835b13554c1a80cf8cd808bbeb0de0b65c3
+    # https://github.com/securego/gosec/releases/download/v2.22.4/gosec_2.22.4_windows_arm64.tar.gz
+    windows_arm64: sha256:3b1ad762ed86b8bf95cb60dc28148da6d77fa2caade9ade7640ecadab065c644
+  '2.22.5':
+    # https://github.com/securego/gosec/releases/download/v2.22.5/gosec_2.22.5_darwin_amd64.tar.gz
+    darwin_amd64: sha256:022b2eab42b5b1d312a5d4a7b77725da46ab50c79458ff14df62cb4672564ef3
+    # https://github.com/securego/gosec/releases/download/v2.22.5/gosec_2.22.5_darwin_arm64.tar.gz
+    darwin_arm64: sha256:73e465b4c5fa8f8bedc4593ce13ab28f1d88575924d7c29a7d7067eaa4c2b0f7
+    # https://github.com/securego/gosec/releases/download/v2.22.5/gosec_2.22.5_linux_amd64.tar.gz
+    linux_amd64: sha256:4b2c79d71054d44d4b96408823dbe80c1a5aac154ca0b3bc5e76dce93c96a791
+    # https://github.com/securego/gosec/releases/download/v2.22.5/gosec_2.22.5_linux_arm64.tar.gz
+    linux_arm64: sha256:2789da2f0fc65083f47b571a19e5c980c0e3a4f07980c7915b0b90449bd8ccbf
+    # https://github.com/securego/gosec/releases/download/v2.22.5/gosec_2.22.5_windows_amd64.tar.gz
+    windows_amd64: sha256:7833ef7a8d58474584a3441d364159736a63b080ec01fc00f6b3bfe667bab1e2
+    # https://github.com/securego/gosec/releases/download/v2.22.5/gosec_2.22.5_windows_arm64.tar.gz
+    windows_arm64: sha256:f21447637539e559c55b51fc3e1b7dd395e30cbb15652e3f2dd173927c08f022
+  '2.22.6':
+    # https://github.com/securego/gosec/releases/download/v2.22.6/gosec_2.22.6_darwin_amd64.tar.gz
+    darwin_amd64: sha256:66c7825c3e73e05be06bb838fa6c317861a0b2f1ceb9a794a517cf2df4148689
+    # https://github.com/securego/gosec/releases/download/v2.22.6/gosec_2.22.6_darwin_arm64.tar.gz
+    darwin_arm64: sha256:ecbfe6524bf550bc134acc318e8a291d9afd58631cfaaca26e5083d795b363b4
+    # https://github.com/securego/gosec/releases/download/v2.22.6/gosec_2.22.6_linux_amd64.tar.gz
+    linux_amd64: sha256:1eaecdba5f077eef82bcc29aeba9b77e705dc78a35fba0adc5899bd48532acf6
+    # https://github.com/securego/gosec/releases/download/v2.22.6/gosec_2.22.6_linux_arm64.tar.gz
+    linux_arm64: sha256:4167cf0c2c09442e54cb6ef44872dacf373b445e75cd75b48940ae738a445da1
+    # https://github.com/securego/gosec/releases/download/v2.22.6/gosec_2.22.6_windows_amd64.tar.gz
+    windows_amd64: sha256:97972691d8a638e2677aa592db3531867027846e0425324d01e78a8eda924c4f
+    # https://github.com/securego/gosec/releases/download/v2.22.6/gosec_2.22.6_windows_arm64.tar.gz
+    windows_arm64: sha256:ae888ae81c038e670556c8b94d71501e1048b5faaf238b954e1e74a6b3e22dc7
+  '2.22.7':
+    # https://github.com/securego/gosec/releases/download/v2.22.7/gosec_2.22.7_darwin_amd64.tar.gz
+    darwin_amd64: sha256:03230a96a293784f44c9a86ca2ef984b1542af7911fa45d42a7d391354a6e4fe
+    # https://github.com/securego/gosec/releases/download/v2.22.7/gosec_2.22.7_darwin_arm64.tar.gz
+    darwin_arm64: sha256:c7dd9264fd649ea31eb3da2aed8b2979cde998bc533d25d8d7bf19deb0fd3569
+    # https://github.com/securego/gosec/releases/download/v2.22.7/gosec_2.22.7_linux_amd64.tar.gz
+    linux_amd64: sha256:d294907637f8724892eabc4b142552407e5b067c6c9e8f766ec26f8b5198b648
+    # https://github.com/securego/gosec/releases/download/v2.22.7/gosec_2.22.7_linux_arm64.tar.gz
+    linux_arm64: sha256:ac81091c67dceb004a2759b86d68488c6834e322c0c19b719e68d4b15bfed6b6
+    # https://github.com/securego/gosec/releases/download/v2.22.7/gosec_2.22.7_windows_amd64.tar.gz
+    windows_amd64: sha256:da7ea6f8f1ca1b3f3e4742eef73d33b8fc5ac11577cf1827673f19493fd3f5f6
+    # https://github.com/securego/gosec/releases/download/v2.22.7/gosec_2.22.7_windows_arm64.tar.gz
+    windows_arm64: sha256:ee48201b29a8e642ebef6a4583bde9d4dd66ab226cfd2ae83d23edf7fdd2cf91
+  '2.22.8':
+    # https://github.com/securego/gosec/releases/download/v2.22.8/gosec_2.22.8_darwin_amd64.tar.gz
+    darwin_amd64: sha256:7c810d368e4de959a44df8867e7f85757876dd6fb28a129c25c397bdaa2807bd
+    # https://github.com/securego/gosec/releases/download/v2.22.8/gosec_2.22.8_darwin_arm64.tar.gz
+    darwin_arm64: sha256:98481cdeb63ea558c4cb2111c8bcb4004fe21988aa066e64efc068640fcf43da
+    # https://github.com/securego/gosec/releases/download/v2.22.8/gosec_2.22.8_linux_amd64.tar.gz
+    linux_amd64: sha256:e2efffdc67f83376ce885d7c10e051bc82ba5768cb7ffd70442de9d5f96a60ea
+    # https://github.com/securego/gosec/releases/download/v2.22.8/gosec_2.22.8_linux_arm64.tar.gz
+    linux_arm64: sha256:ba5e687237a93772133388e78ffc4f5ad0be1274568ed46beb4a92fbf4c016c3
+    # https://github.com/securego/gosec/releases/download/v2.22.8/gosec_2.22.8_windows_amd64.tar.gz
+    windows_amd64: sha256:d0d312ff6c31bb3b8af6b1c5fa27f908df9af3aa29ef7c6bd88e29fe9d4f040b
+    # https://github.com/securego/gosec/releases/download/v2.22.8/gosec_2.22.8_windows_arm64.tar.gz
+    windows_arm64: sha256:ceb6b49c6f0b323260b5fa8fa569be7c98d16f186bdd333d26f55554a9d359b3
+  '2.22.9':
+    # https://github.com/securego/gosec/releases/download/v2.22.9/gosec_2.22.9_darwin_amd64.tar.gz
+    darwin_amd64: sha256:834cfd53005cb642e1064ce0ccd9fa858db2df7b297a792d0d2d3337171dec5f
+    # https://github.com/securego/gosec/releases/download/v2.22.9/gosec_2.22.9_darwin_arm64.tar.gz
+    darwin_arm64: sha256:7b40d50c6b184d5f5eb0c32d6c971c263c9206ffe7ab5f97cf836b52b243362a
+    # https://github.com/securego/gosec/releases/download/v2.22.9/gosec_2.22.9_linux_amd64.tar.gz
+    linux_amd64: sha256:db10e3895443046148ca7558a4b63e3dd0d10867d76b9e5771f07c760636292e
+    # https://github.com/securego/gosec/releases/download/v2.22.9/gosec_2.22.9_linux_arm64.tar.gz
+    linux_arm64: sha256:50c5ae23dfdd37ed8ff6dcb98f634cd70b7c3bf5f2fd683f46e3674a2210270a
+    # https://github.com/securego/gosec/releases/download/v2.22.9/gosec_2.22.9_windows_amd64.tar.gz
+    windows_amd64: sha256:e712fe55dca9732b51f50c69922ea430d9b49d287f2c8c205b5923680cf484e1
+    # https://github.com/securego/gosec/releases/download/v2.22.9/gosec_2.22.9_windows_arm64.tar.gz
+    windows_arm64: sha256:d1c3a7bc9b0a66f3bda117a69e48628aa41f604e60183efbe3310cc62a1e76e5
+  '2.22.10':
+    # https://github.com/securego/gosec/releases/download/v2.22.10/gosec_2.22.10_darwin_amd64.tar.gz
+    darwin_amd64: sha256:ab2744ebf0b539f7d3f1d25db470effcb273440ed7aaefec00c1bf7fe34867dd
+    # https://github.com/securego/gosec/releases/download/v2.22.10/gosec_2.22.10_darwin_arm64.tar.gz
+    darwin_arm64: sha256:06f795a2d7ad784411906545ee881d5c959b93948669a4ca52fd72d2cb276d19
+    # https://github.com/securego/gosec/releases/download/v2.22.10/gosec_2.22.10_linux_amd64.tar.gz
+    linux_amd64: sha256:ed535f46c57a1978acc8fa823df95913eef5e7a82d52422e357eedfb7c573741
+    # https://github.com/securego/gosec/releases/download/v2.22.10/gosec_2.22.10_linux_arm64.tar.gz
+    linux_arm64: sha256:4547ebce3b9912ed8ae4b87247bf8dd72ae7140a0ea989128ab4bacf77e4afa6
+    # https://github.com/securego/gosec/releases/download/v2.22.10/gosec_2.22.10_windows_amd64.tar.gz
+    windows_amd64: sha256:f9551aae364634457625f11e35e9d3ab2d2904db803c337430b16151323b050a
+    # https://github.com/securego/gosec/releases/download/v2.22.10/gosec_2.22.10_windows_arm64.tar.gz
+    windows_arm64: sha256:8d0b7cc37380bdadd95deb63bebf855d99ae308ad2b63850babccd958c1377e8
+  '2.22.11':
+    # https://github.com/securego/gosec/releases/download/v2.22.11/gosec_2.22.11_darwin_amd64.tar.gz
+    darwin_amd64: sha256:3c80f3bfaaec7a4fd796fa4015287419764ba1d0ec76fb089bbfdff693798b4f
+    # https://github.com/securego/gosec/releases/download/v2.22.11/gosec_2.22.11_darwin_arm64.tar.gz
+    darwin_arm64: sha256:9b52690f9e50f05fd025f0a913d1a63df0ce1987e9cf75a1f268d0ae8f0f6ae6
+    # https://github.com/securego/gosec/releases/download/v2.22.11/gosec_2.22.11_linux_amd64.tar.gz
+    linux_amd64: sha256:a9a3fb304a78cd22f4f3673403c70c2ad03011da876c9ca14e17244599d4f0ab
+    # https://github.com/securego/gosec/releases/download/v2.22.11/gosec_2.22.11_linux_arm64.tar.gz
+    linux_arm64: sha256:03e7064337670cf3f6b01b99134b263fc82425618051274dcbda64c1e075218d
+    # https://github.com/securego/gosec/releases/download/v2.22.11/gosec_2.22.11_windows_amd64.tar.gz
+    windows_amd64: sha256:5d89f10a8c4e4a744b2b3e174a7b6cdfc60a260def756f5be1620e096aba254b
+    # https://github.com/securego/gosec/releases/download/v2.22.11/gosec_2.22.11_windows_arm64.tar.gz
+    windows_arm64: sha256:b35442e44c63d922ce8059a111f59b303a5c4a229d4464b98d1a74d2423e16d5
+  '2.23.0':
+    # https://github.com/securego/gosec/releases/download/v2.23.0/gosec_2.23.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:379390445bac7e04559ca2e7962d7940142fafb0fcc4dff9c84baae853bf73fe
+    # https://github.com/securego/gosec/releases/download/v2.23.0/gosec_2.23.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:5caf7a97ad5b9ad638b007a8b64204c81783e5f389fd28e311edce4522a98d01
+    # https://github.com/securego/gosec/releases/download/v2.23.0/gosec_2.23.0_linux_amd64.tar.gz
+    linux_amd64: sha256:95e52a1f9cfae17631383f7b854ba70c987ee243dd16912299f645d3f35516ce
+    # https://github.com/securego/gosec/releases/download/v2.23.0/gosec_2.23.0_linux_arm64.tar.gz
+    linux_arm64: sha256:d7555ad27617f00310b91edaa6773e6d5f828da0afb229623a17def5b428a504
+    # https://github.com/securego/gosec/releases/download/v2.23.0/gosec_2.23.0_windows_amd64.tar.gz
+    windows_amd64: sha256:63e6be6ae6fd2362b7f66cf49c3aa7c5335ef9e0990a70b5322375028d0dac6e
+    # https://github.com/securego/gosec/releases/download/v2.23.0/gosec_2.23.0_windows_arm64.tar.gz
+    windows_arm64: sha256:a0de8efa175857ef0900f9b7722312d84b811d1ccd894a86b78c69b4bbc9eead
+  '2.24.0':
+    # https://github.com/securego/gosec/releases/download/v2.24.0/gosec_2.24.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:584e5732065e3f658de602a489b2c57f4ccec1e355bddd32b7ca0751ee5dad5c
+    # https://github.com/securego/gosec/releases/download/v2.24.0/gosec_2.24.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:31b27317044f2f0cad583a8ee2d5a37c2dcdb83890f0a8031f69900fd0e1e8d7
+    # https://github.com/securego/gosec/releases/download/v2.24.0/gosec_2.24.0_linux_amd64.tar.gz
+    linux_amd64: sha256:b2c04bd2dd76e921a7a1cc8fce15bdf8938a0ec015c44e6945cfb9d117ea42de
+    # https://github.com/securego/gosec/releases/download/v2.24.0/gosec_2.24.0_linux_arm64.tar.gz
+    linux_arm64: sha256:143f3663ce5c033aa79ea0375c35706729435c295f3b6110ae068017a1763b26
+    # https://github.com/securego/gosec/releases/download/v2.24.0/gosec_2.24.0_windows_amd64.tar.gz
+    windows_amd64: sha256:75ab8e2df116ef80beb91603363d2bb0c1afb074460c7bf87eef589efd56c669
+    # https://github.com/securego/gosec/releases/download/v2.24.0/gosec_2.24.0_windows_arm64.tar.gz
+    windows_arm64: sha256:c4220bf8c0e867aaef63a8788ca1c2653b68ef9e99a2c36eec88686077351be0
+  '2.24.6':
+    # https://github.com/securego/gosec/releases/download/v2.24.6/gosec_2.24.6_darwin_amd64.tar.gz
+    darwin_amd64: sha256:b4e1b4461d267309f56ab79dbde85bb17c40ea98cf2132f3ba056ff1b8766d63
+    # https://github.com/securego/gosec/releases/download/v2.24.6/gosec_2.24.6_darwin_arm64.tar.gz
+    darwin_arm64: sha256:67b69909e4b4ab45b4fee63dec38d40f5964bf194ae208c5a2b32a3f6cf8a591
+    # https://github.com/securego/gosec/releases/download/v2.24.6/gosec_2.24.6_linux_amd64.tar.gz
+    linux_amd64: sha256:eaa4c73b9a6323fcabf6ae145f3a98a44e41c3ff8226eddc3e4740e03a4674e7
+    # https://github.com/securego/gosec/releases/download/v2.24.6/gosec_2.24.6_linux_arm64.tar.gz
+    linux_arm64: sha256:c5963ea7b3a458763274dc0ddf29a8667b63fe58ed6f0f60e37d7fa0639259cd
+    # https://github.com/securego/gosec/releases/download/v2.24.6/gosec_2.24.6_windows_amd64.tar.gz
+    windows_amd64: sha256:97e6bda23557cef3407ef3403a151bbdec94387a5c7d5825583023065ad899dc
+    # https://github.com/securego/gosec/releases/download/v2.24.6/gosec_2.24.6_windows_arm64.tar.gz
+    windows_arm64: sha256:89ea42054db9a42ca01774f2df65b8759234cb6cdf23a3281de1be8fa19c434d
+  '2.24.7':
+    # https://github.com/securego/gosec/releases/download/v2.24.7/gosec_2.24.7_darwin_amd64.tar.gz
+    darwin_amd64: sha256:3ca8086f983e3cb7f94b48683e265a8ab558e11a25d272cfdfd38b8c7054a15a
+    # https://github.com/securego/gosec/releases/download/v2.24.7/gosec_2.24.7_darwin_arm64.tar.gz
+    darwin_arm64: sha256:33bee9753d5d2cfd02f6000277cd1065ad55836b18b600fa2923d01ec9d5da53
+    # https://github.com/securego/gosec/releases/download/v2.24.7/gosec_2.24.7_linux_amd64.tar.gz
+    linux_amd64: sha256:543f7bc82865f59c1a109dc1bfb5f2b3b760e83c092d852e9ae9297c74af3304
+    # https://github.com/securego/gosec/releases/download/v2.24.7/gosec_2.24.7_linux_arm64.tar.gz
+    linux_arm64: sha256:5fcb65861a6deedd7f4510b968fe42f9db7a7425d4cdb1db379b6dbc9c0213f8
+    # https://github.com/securego/gosec/releases/download/v2.24.7/gosec_2.24.7_windows_amd64.tar.gz
+    windows_amd64: sha256:07e6230afd82a87f396b7620ad3bd475cca2f200f451675ae4919ecc03dfdde6
+    # https://github.com/securego/gosec/releases/download/v2.24.7/gosec_2.24.7_windows_arm64.tar.gz
+    windows_arm64: sha256:3bbdc066e95dbfb68cecb0e9b7fd6722b2301ddd5c2571ba9209b120cae0dbc6
+  '2.25.0':
+    # https://github.com/securego/gosec/releases/download/v2.25.0/gosec_2.25.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:ae87db4b077398474e4ecc70a7e4568bf3ecab1697894f0e9cdfb62e5d2ec8e8
+    # https://github.com/securego/gosec/releases/download/v2.25.0/gosec_2.25.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:8a7c86702a4fb1e0c02cc8b289ea5fc252afd756b047c77baaf3b243846f9aa4
+    # https://github.com/securego/gosec/releases/download/v2.25.0/gosec_2.25.0_linux_amd64.tar.gz
+    linux_amd64: sha256:ca099f42e37bc8f98ae54c23238e2b81b973c6d6a60c25c34da03f0292af0f32
+    # https://github.com/securego/gosec/releases/download/v2.25.0/gosec_2.25.0_linux_arm64.tar.gz
+    linux_arm64: sha256:fc1b7713a59093b50a9e7329a774a98ba4c2f89b6a7a8b0e305d6d228e86560b
+    # https://github.com/securego/gosec/releases/download/v2.25.0/gosec_2.25.0_windows_amd64.tar.gz
+    windows_amd64: sha256:803651e927b6a15316a0d40170fa1139cf8525866c595d4d21bbf09ac68069df
+    # https://github.com/securego/gosec/releases/download/v2.25.0/gosec_2.25.0_windows_arm64.tar.gz
+    windows_arm64: sha256:8c8939a17b3cb82ab98ccd2722af90d13b738d2920d92913ab3cc28e4c02ced8
+  '2.26.1':
+    # https://github.com/securego/gosec/releases/download/v2.26.1/gosec_2.26.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:0220d7e7887b85846119d239f32ce262eea0110b5a64c59cc6822ec46da141b6
+    # https://github.com/securego/gosec/releases/download/v2.26.1/gosec_2.26.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:2d10709ab4b85f0ae6f4d74b0041ff074e91ec134500e4f3910a3f1ba0056498
+    # https://github.com/securego/gosec/releases/download/v2.26.1/gosec_2.26.1_linux_amd64.tar.gz
+    linux_amd64: sha256:665f48c10b10251ab70ef06635c8522900e6d25b0e6902931a697af2f7646360
+    # https://github.com/securego/gosec/releases/download/v2.26.1/gosec_2.26.1_linux_arm64.tar.gz
+    linux_arm64: sha256:86e98ccb6518ab17fd0d1c795a24f70c60cfd724c9688a72ae2c3e63fbb3b671
+    # https://github.com/securego/gosec/releases/download/v2.26.1/gosec_2.26.1_windows_amd64.tar.gz
+    windows_amd64: sha256:47b211886ff1215a970aa875bcc72e9c2870b558cbe09cdefd845e712f2bba6f
+    # https://github.com/securego/gosec/releases/download/v2.26.1/gosec_2.26.1_windows_arm64.tar.gz
+    windows_arm64: sha256:3e762e363ee83becc499418bda28952a5289881c254a99c4e0a6c4c04e3ada41
+  '2.27.0':
+    # https://github.com/securego/gosec/releases/download/v2.27.0/gosec_2.27.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:b5f2432b5d39d67910a58ad5cde281f00eda82bcff0e319cf5e8bfb18db57022
+    # https://github.com/securego/gosec/releases/download/v2.27.0/gosec_2.27.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:c1ea72fc0b2121880e9dccb78b31630045d0d3ce5768ad9a3b5f6ead5961ebae
+    # https://github.com/securego/gosec/releases/download/v2.27.0/gosec_2.27.0_linux_amd64.tar.gz
+    linux_amd64: sha256:c8233be9778ec2fe8de00f08405a875d0c821eb267bc977be82337f852c596d0
+    # https://github.com/securego/gosec/releases/download/v2.27.0/gosec_2.27.0_linux_arm64.tar.gz
+    linux_arm64: sha256:d535e39cad443bed6993c8d889ae4d628de6d784fd455bf4a0cfeab9f5f34534
+    # https://github.com/securego/gosec/releases/download/v2.27.0/gosec_2.27.0_windows_amd64.tar.gz
+    windows_amd64: sha256:c0a25e582fe763bc1efda9498179a745c5ebc248eabb691e061d7bc3a208f0d9
+    # https://github.com/securego/gosec/releases/download/v2.27.0/gosec_2.27.0_windows_arm64.tar.gz
+    windows_arm64: sha256:3ed34fdde6a2bf4511fa452c86779629e8db8ccc3c41c3cca8831673bb3b99dd
+  '2.27.1':
+    # https://github.com/securego/gosec/releases/download/v2.27.1/gosec_2.27.1_darwin_amd64.tar.gz
+    darwin_amd64: sha256:117cf8dfe02b8746dad579f6ad01019e7c548bb36451e400993d662714dddcd9
+    # https://github.com/securego/gosec/releases/download/v2.27.1/gosec_2.27.1_darwin_arm64.tar.gz
+    darwin_arm64: sha256:e2d31bb4572471f47489dd6d2f3c98e9261dc65b1889c2a01c48d73d4e40038b
+    # https://github.com/securego/gosec/releases/download/v2.27.1/gosec_2.27.1_linux_amd64.tar.gz
+    linux_amd64: sha256:a1cc5fba45fb51131ba05dee4029b364f62f4b6739b8f24236f93de82f40da40
+    # https://github.com/securego/gosec/releases/download/v2.27.1/gosec_2.27.1_linux_arm64.tar.gz
+    linux_arm64: sha256:33582a6ed6878e4a0456585a8c3b043eef74d989d606bef85afc1a0f9b12f475
+    # https://github.com/securego/gosec/releases/download/v2.27.1/gosec_2.27.1_windows_amd64.tar.gz
+    windows_amd64: sha256:5f775953d10f1bbb407e33b388c5922a10c6b5dae24033bd2a930743d932308c
+    # https://github.com/securego/gosec/releases/download/v2.27.1/gosec_2.27.1_windows_arm64.tar.gz
+    windows_arm64: sha256:75677c2a7cd84d711e544467880cef0dd3c568a41c414eb4e6fe7316748ab754
+  '2.28.0':
+    # https://github.com/securego/gosec/releases/download/v2.28.0/gosec_2.28.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:ad23af3a6bfef8112a2da386acd61ede1374c8d022c06d8ef130ccf9748311d4
+    # https://github.com/securego/gosec/releases/download/v2.28.0/gosec_2.28.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:6c4993a0ab5e3007d66c87cbcb4e3948f8000971f8eeaf3ac269cbc87a603ba4
+    # https://github.com/securego/gosec/releases/download/v2.28.0/gosec_2.28.0_linux_amd64.tar.gz
+    linux_amd64: sha256:d7882e505b1ff345d458bf0e893eec8019bc849f861ad73a212869540dd505ff
+    # https://github.com/securego/gosec/releases/download/v2.28.0/gosec_2.28.0_linux_arm64.tar.gz
+    linux_arm64: sha256:63259681b6e4b9e7a24d4e187b485e75d3844d28d512b0c97dc831e51d374720
+    # https://github.com/securego/gosec/releases/download/v2.28.0/gosec_2.28.0_windows_amd64.tar.gz
+    windows_amd64: sha256:12216d53e57b4dbe1ce77acd7422e338ae5e76eaafe37e9a845d309256b14729
+    # https://github.com/securego/gosec/releases/download/v2.28.0/gosec_2.28.0_windows_arm64.tar.gz
+    windows_arm64: sha256:329f6bc07cab664a2135457b3f1b7b085685609d73a874c15b0c8c0391bcbf81
+  '2.29.0':
+    # https://github.com/securego/gosec/releases/download/v2.29.0/gosec_2.29.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:a48152c3c009988f1750b6508316339c8b55076d24b1a958789e30ea2a21794c
+    # https://github.com/securego/gosec/releases/download/v2.29.0/gosec_2.29.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:7ab6a92c1983b7cb9df12b3ac20fb270afa43cfa12a143c354edae3109c763e5
+    # https://github.com/securego/gosec/releases/download/v2.29.0/gosec_2.29.0_linux_amd64.tar.gz
+    linux_amd64: sha256:6431b119741c1f4a50fdfcf94e782e16b9e642afc8c7fa9b5d39d48bf3003095
+    # https://github.com/securego/gosec/releases/download/v2.29.0/gosec_2.29.0_linux_arm64.tar.gz
+    linux_arm64: sha256:c71244ec8d37488fd479d0d26990968fee03ece48b305d8224ac0c1ebd66e87c
+    # https://github.com/securego/gosec/releases/download/v2.29.0/gosec_2.29.0_windows_amd64.tar.gz
+    windows_amd64: sha256:67cd5ca3a80280b27102a8d6482e7124e8a47bda240412a0fcd1bb7f1be96faf
+    # https://github.com/securego/gosec/releases/download/v2.29.0/gosec_2.29.0_windows_arm64.tar.gz
+    windows_arm64: sha256:6165a36fe42ec5cbab06c1b42c1e26abb5d0b6dc789fb8661e6fe911cd30d460
+  '2.30.0':
+    # https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:1b10b496954791f4b57448722f0cb93c0fa4aba24e9d286c0459dfde593e0898
+    # https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:cac8c480673fc179798402b6d86efc12b6bcf11c18bcf377fda02cc55846dd97
+    # https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_linux_amd64.tar.gz
+    linux_amd64: sha256:3fcce2c4e802ff4169217874602a7df355e9a37bcb6ffaa34b08f3d5f336cdfb
+    # https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_linux_arm64.tar.gz
+    linux_arm64: sha256:0867994920453070a5d6a713e35921a3058473e5c3bf777fdd5a2d6f95313fda
+    # https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_windows_amd64.tar.gz
+    windows_amd64: sha256:503bdfe6155584f2497ef855846b66406bce5b574ce1a9c7a7bb171aff2caa02
+    # https://github.com/securego/gosec/releases/download/v2.30.0/gosec_2.30.0_windows_arm64.tar.gz
+    windows_arm64: sha256:836d13d37d53356d6214cdee7dae3fb2a3f9d5baf2b2ee38f6d2329c7c62e5aa
+  '2.31.0':
+    # https://github.com/securego/gosec/releases/download/v2.31.0/gosec_2.31.0_darwin_amd64.tar.gz
+    darwin_amd64: sha256:648ffc2c2686776619991c4eff244188501f1a037255f6ed0fcc9d026d7ae667
+    # https://github.com/securego/gosec/releases/download/v2.31.0/gosec_2.31.0_darwin_arm64.tar.gz
+    darwin_arm64: sha256:7204ae488d15f537045421cf8b89b19d3fcdb72f1b1bf7d8c566cd11e1b32a1e
+    # https://github.com/securego/gosec/releases/download/v2.31.0/gosec_2.31.0_linux_amd64.tar.gz
+    linux_amd64: sha256:2b7a0a078ae4a524459181d8eec8fb993a171c6038ffc9c0b3e8d2223f0e5cf0
+    # https://github.com/securego/gosec/releases/download/v2.31.0/gosec_2.31.0_linux_arm64.tar.gz
+    linux_arm64: sha256:719f8c98eebda2107dcf1a4f8140468f59e50dee786bd2d0c919b58d7784078f
+    # https://github.com/securego/gosec/releases/download/v2.31.0/gosec_2.31.0_windows_amd64.tar.gz
+    windows_amd64: sha256:1361d3587702ae62709432e29258198e74802f104aca568de3f85e89e8344f32
+    # https://github.com/securego/gosec/releases/download/v2.31.0/gosec_2.31.0_windows_arm64.tar.gz
+    windows_arm64: sha256:262301705f3cf75a08ce6fa87f0997b6ffd993902b5516df4d793b954ca3d204
